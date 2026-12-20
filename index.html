@@ -1,0 +1,73 @@
+<!doctype html><html lang="es"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Melisa Belén Pertega | Administración</title><style>*{box-sizing:border-box}body{margin:auto;width:min(1100px,91%);background:#faf9f6;color:#233337;font:16px/1.55 Arial,sans-serif}a{text-decoration:none;color:inherit}header,header a,nav,nav a,.intro,section{display:flex;align-items:center;gap:12px}header{justify-content:space-between;padding:18px 0;border-bottom:1px solid #ddd;font-weight:bold}header img,.intro img{width:42px;border-radius:50%}header span,footer{font-size:14px;color:#465b5b}.intro,section{gap:6%;padding:38px 5%;background:color-mix(in srgb,var(--c) 8%,white);border-radius:24px;margin:26px 0}.intro img{width:155px;box-shadow:0 0 0 6px white}label{font:bold 12px Arial;letter-spacing:2px;text-transform:uppercase;color:var(--c)}h1,h2{font:normal clamp(38px,5vw,62px)/1.04 Georgia;letter-spacing:-.045em;margin:10px 0 16px;color:var(--c)}h2{font-size:34px;margin:36px 0 22px}nav{margin-top:16px;flex-wrap:wrap;gap:8px}nav a,.cv{display:inline-flex;align-items:center;padding:12px 18px;border-radius:30px;font:bold 15px Arial;background:white;min-height:46px;gap:7px}.wa{background:#087448;color:white}.cv{background:var(--c);color:white}.grid,main{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.photo{background:url(fondo.webp) no-repeat;background-size:202% 202%;aspect-ratio:1;border-radius:18px}.card{font-size:14px;transition:transform .2s}.card:hover{transform:translateY(-5px)}strong{display:block;font-size:21px;color:var(--c);margin-top:12px}i{float:right;font-style:normal}section .photo{flex:0 0 41%;width:41%}main{grid-template-columns:1fr 1fr}article{border-top:2px solid var(--c);padding:20px 0}b{font-size:18px}small{display:block;color:var(--c)}p{color:#435456}footer{padding:26px 0;margin-top:40px;border-top:1px solid #ddd}nav a:hover,.cv:hover{box-shadow:0 0 0 2px var(--c)}
+@media(max-width:850px){.grid{grid-template-columns:1fr 1fr}section,.intro{flex-direction:column;align-items:start;gap:20px;padding:22px 5%}section .photo{order:-1;width:100%;aspect-ratio:auto;height:190px;flex:none;background-size:202% 202%;height:auto;aspect-ratio:1;width:min(100%,310px);align-self:center}.intro img{width:96px}main{display:block}header,header span{font-size:13px}header span{text-align:right}strong{font-size:17px}i{display:none}nav a{padding:10px 12px;font-size:14px}}
+.person{display:flex;align-items:center;gap:14px;color:var(--c)}.person img{width:86px;border-radius:50%}section>div:first-child{min-width:0} @media(max-width:850px){section .photo{order:1}nav a{font-size:13px}header a{gap:6px}.person img{width:68px}}
+.profile{display:block}.profile:target{display:block}body:has(.profile:target) #index{display:none}
+.profile section{display:grid;grid-template-columns:1.2fr 1fr;gap:32px}.profile section .photo{width:100%;order:initial}.profile h1{font-size:clamp(36px,4.6vw,58px)}.profile nav a:not(.wa){color:#233337}.profile article p{max-width:65ch}.profile aside{margin:22px 0}.profile small:empty{display:none}.skills{display:flex;gap:12px;flex-wrap:wrap}.skills span{padding:9px 14px;font-weight:bold;font-size:15px}
+#administracion section{border-radius:0;background:white;border-left:6px solid var(--c);grid-template-columns: .85fr 1.3fr}
+#administracion section .photo{grid-row:1;border-radius:48% 48% 0 0}
+#administracion .skills span{border-bottom:1px solid;color:var(--c);font:italic 20px Georgia}
+#administracion main{display:block}#administracion article{display:grid;grid-template-columns:1fr 1.6fr;gap:4px 24px;border-top:1px solid #cfc2dd}
+#administracion article p{grid-column:2;grid-row:1/3;margin:0}
+#maestranza section{background:linear-gradient(120deg,#ddf4f2,#f3fcf9);border-radius:40px}
+#maestranza section .photo{border-radius:50%;border:9px solid white}
+#maestranza h1,#maestranza h2{font-family:Arial;font-weight:700}
+#maestranza .skills span{background:#d8f1eb;border-radius:30px;color:#00584e}
+#maestranza .skills span:before{content:"✓  "}
+#maestranza main{display:block;border-left:2px solid #8acbc0;margin-left:10px}
+#maestranza article{border:0;padding:0 0 14px 28px;position:relative}
+#maestranza article:before{content:"";position:absolute;left:-8px;top:5px;background:var(--c);width:14px;height:14px;border-radius:50%}
+#produccion section{color:white;background-color:#10273b;background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:24px 24px;border-radius:0}
+#produccion section p{color:#e1ecf3}#produccion .person,#produccion h1{color:#fff}
+#produccion h1,#produccion h2{font-family:Arial;font-weight:900;text-transform:uppercase}
+#produccion section .photo,#produccion a.cv{border-radius:3px}#produccion .cv{background:#91ebcb;color:#10273b}
+#produccion .skills{counter-reset:step;gap:3px}#produccion .skills span{flex:auto;background:#163650;color:white;font:16px monospace;padding:16px}
+#produccion .skills span:before{counter-increment:step;content:"0" counter(step) " / ";color:#91ebcb}
+#produccion article{background:white;padding:22px;border-top:4px solid #217693}
+#ventas section{background:#ffebde;grid-template-columns:.8fr 1.2fr;border-radius:0 60px 0 60px}
+#ventas section .photo{grid-row:1;transform:rotate(-3deg);box-shadow:0 12px 25px #68291522;border:7px solid white}
+#ventas h1{font-style:italic;font-weight:bold}
+#ventas .skills{justify-content:center;color:#89331e;font-family:Georgia}
+#ventas .skills span{font-size:20px}#ventas .skills span:before{content:"✦  "}
+#ventas main{grid-template-columns:1.2fr 1fr}#ventas article{border:0;padding:24px;border-radius:18px;background:#f6e9df}
+#ventas article:first-child{grid-row:span 2;background:#83361f;color:white;display:flex;flex-direction:column;justify-content:center}
+#ventas article:first-child b{font:32px Georgia}#ventas article:first-child p{color:white;font-size:19px}
+#ventas article:last-child{grid-column:1/-1}
+@media(max-width:850px){.profile section[id],body .profile section{display:flex;flex-direction:column;align-items:stretch;padding:22px 6%;gap:20px}.profile section .photo{width:min(100%,270px);align-self:center;order:2}.profile .person{gap:8px}.profile .person b{font-size:16px}.profile nav a{max-width:100%;overflow-wrap:anywhere}.profile main,#ventas main,#administracion article{display:block}.profile article{margin-bottom:12px}#administracion article p{margin-top:10px}.skills{gap:4px}#ventas .skills{justify-content:start}.skills span{padding:6px 8px}#produccion h1{font-size:clamp(26px,8vw,46px)}}
+
+.cover{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;gap:4%;padding:48px 5%;margin:20px 0 0;border-radius:24px;background:#123;color:white}
+.cover .photo{position:absolute;z-index:-2;top:50%;left:50%;width:max(100%,420px);transform:translate(-50%,-50%);border-radius:0}
+.cover:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#101624cc,#10162499 60%,#10162422);z-index:-1}
+.cover img{width:clamp(140px,18vw,204px);border:5px solid white;box-shadow:0 8px 32px #0004;border-radius:50%}
+.cover b{display:block;font-size:clamp(30px,4.5vw,56px);line-height:1.06;letter-spacing:-.04em;text-shadow:0 2px 14px #0005}
+.cover span{display:block;font-size:19px;margin:12px 0 18px}
+.cover .wa,.floatwa{display:inline-flex;align-items:center;gap:9px;background:#00764c;color:white;border-radius:40px;padding:10px 18px;font:bold 16px Arial;box-shadow:0 3px 15px #0003;border:1px solid #ffffff80}
+.floatwa{position:fixed;bottom:18px;right:16px;z-index:10;padding:12px;background:#07894e;border:2px solid white}
+.floatwa svg{width:32px;height:32px}
+.wa:hover,.floatwa:hover{background:#005d39}
+body .profile[id] section{display:block;margin:16px 0;padding:26px 5%}
+.profile section h1{font-size:clamp(30px,4vw,46px)}
+.profile section p{max-width:78ch}
+.profile section nav{display:inline-flex;margin:8px}
+#administracion .cover b{font-family:Georgia;font-weight:400}
+#produccion .cover{border-radius:0}#produccion .cover b{text-transform:uppercase}
+#ventas .cover b{font-family:Georgia;font-style:italic}
+footer{padding-bottom:90px}
+@media(max-width:670px){.cover{flex-direction:column;text-align:center;padding:24px 10px;gap:12px}.cover:after{background:linear-gradient(#13172133,#111928dd 67%)}.cover span{font-size:16px}.cover .wa{font-size:14px;padding:9px 12px}.cover .photo{width:max(100%,520px)}.profile section nav{margin:10px 0}.cover img{width:144px}}
+:root{--deep:#281447;--paper:#f6f3fc;--accent:#e3d6ff}
+body{background:var(--paper);color:var(--deep)}
+header{border-color:var(--accent)}header b{color:var(--c);font-size:21px}
+.cover:after{background:linear-gradient(98deg,var(--deep) 0%,color-mix(in srgb,var(--deep) 90%,transparent) 38%,color-mix(in srgb,var(--deep) 76%,transparent) 68%,transparent 120%)}
+.cover img{border-color:var(--accent)}
+.cover span{color:white;font-weight:600}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.profile[id] .cover .actions a{min-height:52px;padding:11px 19px;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;gap:9px;box-shadow:0 3px 12px #0002}
+.profile[id] .actions .cv{background:var(--accent);color:var(--deep);font-size:17px}
+.profile[id] .actions .cv:hover{background:white}
+.cover .wa{background:#006442}
+a:focus-visible{outline:3px solid #ffbb41;outline-offset:4px}
+section nav a{border:1px solid #d7dce3}
+#ventas article:first-child{background:var(--deep)}#ventas article:not(:first-child){background:#ffe4da}
+#produccion section{background-color:var(--deep)}#produccion .skills span{background:var(--c)}#produccion .skills span:before{color:white}
+#maestranza section{background:linear-gradient(110deg,#d1f5ed,white)}
+@media(max-width:760px){.actions{justify-content:center}.cover{flex-direction:column;text-align:center;padding:24px 12px;gap:16px}.cover:after{background:linear-gradient(#0002,var(--deep) 68%)}.cover .photo{width:max(100%,600px)}.cover img{width:142px}.profile[id] .cover .actions a{padding:10px;font-size:15px;width:min(100%,270px)}.profile[id] section nav{margin:0}header b{font-size:16px}header span{text-align:right}}
+</style><body><div id="administracion" class="profile" style="--c:#50307d"><header><b>Administración</b><span>Moreno · Buenos Aires</span></header><div class="cover"><div class="photo" style="background-position:left top"></div><img src="melisa.jpg" alt="Melisa Belén Pertega"><div><b>Melisa Belén Pertega</b><span>Administración y proveedores</span><div class="actions"><a class="cv" download="CV_Melisa_Administracion.pdf" href="CV_Melisa_Administracion.pdf"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Descargar CV</a><a class="wa" href="https://wa.me/5491137824153?text=Hola%2C%20Melisa.%20Vi%20tu%20perfil%20de%20Apoyo%20administrativo%20y%20quisiera%20conversar%20con%20vos%20sobre%20una%20propuesta%20laboral."><svg width="27" height="27" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path fill="none" stroke="white" stroke-width="1.8" d="M3 21l1.4-5A9.4 9.4 0 1 1 8 19.7Z"/><path d="M8 6.7q-2 1-1 4t5 5q4 2 5-1l.1-1-3-1.4-1.2 1.4q-2.5-1-3.6-3.6l1-1-1.2-2.8Z"/></svg>WhatsApp · 11 3782 4153</a></div></div></div><section><div><h1>Apoyo administrativo</h1><p>En GET Electronics colaboré con tareas administrativas, mantuve contacto con proveedores y preparé productos para su entrega. También tengo experiencia en atención al público.</p><nav><a href="mailto:melisapertega@gmail.com">melisapertega@gmail.com</a></nav></div></section><div class="skills"><span>Organización</span><span>Proveedores</span><span>Apoyo a ventas</span></div><aside>Secundario completo · Disponibilidad de jornada completa</aside><h2>Experiencia y responsabilidades</h2><main><article><b>GET Electronics · Apoyo administrativo</b><small></small><p>Colaboré en tareas administrativas, en el contacto con proveedores y en la preparación de productos para su entrega.</p></article><article><b>Comercio de telefonía · Ventas</b><small></small><p>Atendí consultas sobre celulares y accesorios. Asesoré a clientes en la elección de productos y concreté ventas.</p></article><article><b>Sulimp · Hospital San Juan de Dios</b><small>Jun – Dic 2026</small><p>Limpié habitaciones, baños y áreas comunes según los protocolos hospitalarios. Clasifiqué y retiré residuos siguiendo las normas de seguridad.</p></article><article><b>Madero Walk · Salón de eventos</b><small>2025 – 2026</small><p>Mantuve en condiciones salones y sanitarios durante los eventos. Atendí derrames y organicé la limpieza al cierre.</p></article></main><footer><a href="mailto:melisapertega@gmail.com">melisapertega@gmail.com</a> · Moreno, Buenos Aires</footer></div><a class="floatwa" aria-label="Escribirle a Melisa por WhatsApp" href="https://wa.me/5491137824153?text=Hola%2C%20Melisa.%20Vi%20tu%20perfil%20de%20Apoyo%20administrativo%20y%20quisiera%20conversar%20con%20vos%20sobre%20una%20propuesta%20laboral."><svg width="27" height="27" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path fill="none" stroke="white" stroke-width="1.8" d="M3 21l1.4-5A9.4 9.4 0 1 1 8 19.7Z"/><path d="M8 6.7q-2 1-1 4t5 5q4 2 5-1l.1-1-3-1.4-1.2 1.4q-2.5-1-3.6-3.6l1-1-1.2-2.8Z"/></svg></a></body></html>
